@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Toko Baju Rani</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div>
+        <h1>Toko Baju Rani</h1>
+        <p>Fashion kasual, modern, dan nyaman untuk semua aktivitas.</p>
+      </div>
+      <button id="cartToggle" class="cart-button">
+        🛒 <span id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="hero-copy">
+        <h2>Temukan koleksi baju terbaru</h2>
+        <p>Lengkap untuk pria, wanita, dan anak-anak. Belanja mudah, cepat, dan aman.</p>
+      </div>
+      <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=900&q=80" alt="Model baju" />
+    </section>
+
+    <section class="filters container">
+      <div class="search-group">
+        <label for="searchInput">Cari produk:</label>
+        <input id="searchInput" type="text" placeholder="Cari baju, warna, tipe..." />
+      </div>
+      <div class="category-group">
+        <button class="category-button active" data-category="semua">Semua</button>
+        <button class="category-button" data-category="wanita">Wanita</button>
+        <button class="category-button" data-category="pria">Pria</button>
+        <button class="category-button" data-category="anak">Anak</button>
+      </div>
+    </section>
+
+    <section class="product-list container" id="productList"></section>
+
+    <section class="about container">
+      <h2>Tentang Toko Baju Rani</h2>
+      <p>
+        Toko Baju Rani menyediakan pilihan pakaian yang nyaman, trendi, dan ramah di kantong.
+        Kami fokus pada kualitas bahan, desain modern, dan pengalaman belanja online yang mudah.
+      </p>
+      <ul>
+        <li>Stok pakaian kasual harian</li>
+        <li>Ukuran untuk semua usia</li>
+        <li>Proses pemesanan cepat</li>
+      </ul>
+    </section>
+  </main>
+
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="cart-header">
+      <h3>Keranjang Belanja</h3>
+      <button id="closeCart">×</button>
+    </div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="cart-summary">
+      <span>Total:</span>
+      <strong id="cartTotal">Rp0</strong>
+    </div>
+    <button id="checkoutButton" class="checkout-button">Checkout</button>
+  </aside>
+
+  <div class="overlay hidden" id="pageOverlay"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
